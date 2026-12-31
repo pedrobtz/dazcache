@@ -207,8 +207,8 @@ labels (shared `ci.md`):
   default R-hub containers stay, as the only R-devel legs; `nosuggests: true`.
 - `coverage.yaml` — `coverage.yml`, pinned to a commit (`v1.43.0`) because it holds a
   write token; on pull requests and weekly.
-- `pkgdown.yaml` — `pkgdown.yml@v1`: builds on pull requests, deploys from main and
-  releases.
+- `pkgdown.yaml` — `pkgdown.yml@v1`: builds and deploys from main and releases; never
+  on a pull request.
 - `assurance.yaml` — `assurance.yml@v1`: holds `.agents/assurance.md` to the standard.
 - `cran-special.yaml` — `cran-special.yml@v1`: CRAN's `rlibro` and `vnu` (`rcnst` skips a
   package with no `src/`); weekly, on dispatch and under `full-ci` only.
