@@ -134,7 +134,7 @@ quotes <- cache_memoise(fetch_quotes, s)
 
 system.time(quotes("XTKS", as.Date("2026-08-29")))
 #>    user  system elapsed 
-#>   0.003   0.000   0.503
+#>   0.003   0.000   0.559
 system.time(quotes("XTKS", as.Date("2026-08-29")))
 #>    user  system elapsed 
 #>   0.001   0.000   0.001
@@ -192,7 +192,7 @@ cache_entries(s)[, c("key", "bytes", "inline", "expires")]
 #> 1                <NA>
 #> 2                <NA>
 #> 3                <NA>
-#> 4 2026-12-11 14:47:11
+#> 4 2026-12-31 14:48:13
 #> 5                <NA>
 #> 6                <NA>
 ```
